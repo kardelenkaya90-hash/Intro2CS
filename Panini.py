@@ -18,3 +18,19 @@ plan.remove("shopping")
 print(plan)
 weekend = ["hiking", "visiting friends"]
 print(plan + weekend)
+
+city = ("Poznan", "Poland", 52.41, 16.93)
+print(city)
+
+print(city[1])
+print(city[-1])
+print(type(city))
+
+name, country, lat, lon = city
+print(name)
+print(lat)
+
+city_list = list(city)
+city_list[1] = "Turkey"
+city = tuple(city_list)
+print(city)
