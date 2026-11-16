@@ -42,3 +42,19 @@ print(mine | friend)
 print(mine & friend)
 print(mine - friend)
 print(mine ^ friend)
+
+words = {"cat": "kedi", "dog": "köpek", "house": "ev", "book": "kitap"}
+
+print(words["cat"])
+print(len(words))
+
+words["apple"] = "elma"
+words["house"] = "konut"
+print(words)
+
+words.update({"water": "su", "tree": "ağaç"})
+print(words)
+
+print(list(words.keys()))
+print(list(words.values()))
+print(list(words.items()))
