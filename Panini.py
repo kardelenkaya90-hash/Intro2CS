@@ -34,3 +34,11 @@ city_list = list(city)
 city_list[1] = "Turkey"
 city = tuple(city_list)
 print(city)
+
+mine = {"pizza", "sushi", "pasta", "soup", "salad"}
+friend = {"pizza", "burger", "soup", "kebab", "tacos"}
+
+print(mine | friend)
+print(mine & friend)
+print(mine - friend)
+print(mine ^ friend)
