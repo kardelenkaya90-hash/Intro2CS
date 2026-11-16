@@ -38,10 +38,10 @@ print(city)
 mine = {"pizza", "sushi", "pasta", "soup", "salad"}
 friend = {"pizza", "burger", "soup", "kebab", "tacos"}
 
-print(mine | friend)
-print(mine & friend)
-print(mine - friend)
-print(mine ^ friend)
+print(mine.union(friend))
+print(mine.intersection(friend))
+print(mine.difference(friend))
+print(mine.symmetric_difference(friend))
 
 words = {"cat": "kedi", "dog": "köpek", "house": "ev", "book": "kitap"}
 
