@@ -13,3 +13,17 @@ if day == "Sat":
     print("Weekend price")
 else:
     print("Weekday price")
+
+language = "english"
+if language == "English":
+    print("Hello")
+elif language == "Polish":
+    print("Cześć")
+elif language == "Spanish":
+    print("Hola")
+elif language == "German":
+    print("Hallo")
+elif language == "Turkish":
+    print("Merhaba")
+else:
+    print("I do not know this language yet")
