@@ -27,3 +27,15 @@ elif language == "Turkish":
     print("Merhaba")
 else:
     print("I do not know this language yet")
+
+    word = "cat"
+irregular = {"child": "children", "mouse": "mice"}
+
+if word in irregular:
+    print(irregular[word])
+elif word[-1] in ("s", "x", "z"):
+    print(word + "es")
+elif word[-1] == "y" and word[-2] not in ("a", "e", "i", "o", "u"):
+    print(word[:-1] + "ies")
+else:
+    print(word + "s")
