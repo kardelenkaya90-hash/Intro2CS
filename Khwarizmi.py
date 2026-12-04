@@ -19,3 +19,9 @@ print("Total:", total)
 print("Average:", total / count)
 
 above_ten = 0
+
+for p in prices:
+    if p > 10:
+        above_ten += 1
+
+print("Above 10:", above_ten)
