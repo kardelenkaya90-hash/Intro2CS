@@ -25,3 +25,34 @@ for p in prices:
         above_ten += 1
 
 print("Above 10:", above_ten)
+
+
+words = ["bus", "box", "city", "day", "cat", "buzz", "child", "mouse"]
+irregular = {"child": "children", "mouse": "mice"}
+plurals = []
+for word in words:
+    if word in irregular:
+        plural = irregular[word]
+    elif word[-1] in ("s", "x", "z"):
+        plural = word + "es"
+    elif word[-1] == "y" and word[-2] not in ("a", "e", "i", "o", "u"):
+        plural = word[:-1] + "ies"
+    else:
+        plural = word + "s"
+    plurals.append(plural)
+
+    vowels = 0
+    # Loop: count the vowels of this plural, letter by letter
+    for letter in plural:
+        if letter in "aeiou":
+            vowels += 1
+
+    print(word, plural, vowels)
+
+total = 0
+index = 0
+while total < 30:
+    total += len(plurals[index])
+    index += 1
+
+print("Plurals needed:", index)
